@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 560">
+  <!-- strings -->
+  <g fill="none" stroke="#ffffff" stroke-width="1.5" opacity=".7">
+    <path d="M370 170Q330 380 190 462"/>
+    <path d="M130 130Q150 330 70 480"/>
+    <path d="M510 300Q500 410 440 452"/>
+  </g>
+  <!-- large red kite -->
+  <g transform="translate(370 170) rotate(16)">
+    <path d="M0-140 140 0 0 140-140 0Z" fill="#c9242c"/>
+    <path d="M0-140 70-70 0 0-70-70Z" fill="#f2b01e"/>
+    <path d="M0 118 44 190H-44Z" fill="#ffffff"/>
+    <path d="M0-140V140M-140 0Q0-130 140 0" fill="none" stroke="#14263f" stroke-width="3"/>
+  </g>
+  <!-- white kite -->
+  <g transform="translate(130 130) rotate(-18)">
+    <path d="M0-66 66 0 0 66-66 0Z" fill="#ffffff"/>
+    <path d="M0-66 66 0H-66Z" fill="#7fb4d6"/>
+    <path d="M0 56 20 90H-20Z" fill="#c9242c"/>
+    <path d="M0-66V66M-66 0Q0-62 66 0" fill="none" stroke="#14263f" stroke-width="2"/>
+  </g>
+  <!-- yellow kite -->
+  <g transform="translate(520 350) rotate(24)">
+    <path d="M0-48 48 0 0 48-48 0Z" fill="#f2b01e"/>
+    <path d="M0-20 20 0 0 20-20 0Z" fill="#c9242c"/>
+    <path d="M0 40 15 66H-15Z" fill="#ffffff"/>
+  </g>
+  <!-- rooftops with a water tank and parapets -->
+  <path d="M0 560V480H120V500H160V462H250V490H300V440H320V410H380V440H400V452H480V500H540V476H600V560Z" fill="#14263f"/>
+  <g fill="#f2b01e">
+    <path d="M30 510h16v22H30zM64 510h16v22H64zM190 490h16v22h-16zM334 470h16v22h-16zM420 480h16v22h-16zM566 506h16v22h-16z"/>
+  </g>
+</svg>
