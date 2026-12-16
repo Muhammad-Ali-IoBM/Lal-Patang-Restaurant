@@ -2,7 +2,7 @@
 
 A responsive single-page website for a fictional rooftop restaurant in Karachi, built for Lab 13 (Open Ended Lab).
 
-**Live demo:** https://Muhammad-Ali-IoBM.github.io/lal-patang-restaurant/
+**Live demo:** https://Muhammad-Ali-IoBM.github.io/Lal-Patang-Restaurant/
 
 ## Project description
 
@@ -28,8 +28,8 @@ The form runs in the browser only. It checks the details but does not send them 
 ## Setup instructions
 
 ```bash
-git clone https://github.com/Muhammad-Ali-IoBM/lal-patang-restaurant.git
-cd lal-patang-restaurant
+git clone https://github.com/Muhammad-Ali-IoBM/Lal-Patang-Restaurant.git
+cd Lal-Patang-Restaurant
 ```
 
 Open `index.html` in a browser. There is nothing to install or build.
