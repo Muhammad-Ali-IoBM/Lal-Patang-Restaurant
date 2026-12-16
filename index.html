@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lal Patang is a rooftop kitchen in Karachi serving charcoal grills, karahi and chai from sunset to midnight.">
+  <title>Lal Patang | Rooftop Kitchen, Karachi</title>
+  <link rel="icon" href="assets/images/kite.svg" type="image/svg+xml">
+
+  <!-- EXTERNAL CSS: primary styling for the whole site -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- INTERNAL CSS: styles used only by this page's hero -->
+  <style>
+    .hero {
+      background-color: #17407a;
+      color: #ffffff;
+      overflow: hidden;
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 32px;
+      min-height: 560px;
+    }
+    .hero h1 {
+      font-size: clamp(3.2rem, 8vw, 6rem);
+      line-height: 0.95;
+      margin: 0 0 20px;
+    }
+    .hero p {
+      font-size: 1.25rem;
+      max-width: 30em;
+      margin: 0 0 28px;
+    }
+    .hero img {
+      display: block;
+      width: 100%;
+      height: auto;
+      align-self: end;
+    }
+    @media (max-width: 760px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        min-height: 0;
+        padding-top: 48px;
+      }
+    }
+  </style>
+
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img src="assets/images/kite.svg" alt="" width="30" height="36">
+        Lal Patang
+      </a>
+      <button id="navToggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <nav id="siteNav" class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#menu">Food</a></li>
+          <li><a href="#story">Our story</a></li>
+          <li><a href="#visit">Hours</a></li>
+          <li><a href="#contact">Book a table</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div>
+          <h1>Dinner, four floors up.</h1>
+          <p>Charcoal grills, karahi cooked to order and strong chai on a Karachi rooftop. We light the coals at sunset.</p>
+          <a class="button" href="#menu">See the food</a>
+          <a class="text-link" href="#contact">Book a table</a>
+        </div>
+        <img src="assets/images/hero-kites.svg" alt="Red, yellow and white paper kites flying above a row of city rooftops" width="600" height="560">
+      </div>
+    </section>
+
+    <!-- Content section 1: menu with an interactive filter -->
+    <section class="section" id="menu">
+      <div class="container">
+        <h2>What's cooking</h2>
+        <!-- INLINE CSS: single element styling demonstration -->
+        <p style="background-color: #f2b01e; color: #14263f; padding: 10px 16px; margin: 0 0 28px; display: inline-block; font-weight: 600;">Order any karahi before 7 pm and the naan is on us.</p>
+
+        <div class="filters" role="group" aria-label="Filter the menu">
+          <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Everything</button>
+          <button type="button" class="filter" data-filter="grill" aria-pressed="false">Grill</button>
+          <button type="button" class="filter" data-filter="karahi" aria-pressed="false">Karahi</button>
+          <button type="button" class="filter" data-filter="veg" aria-pressed="false">Vegetarian</button>
+          <button type="button" class="filter" data-filter="sweet" aria-pressed="false">Chai and sweets</button>
+        </div>
+        <p id="menuCount" class="menu-count" aria-live="polite"></p>
+
+        <ul class="menu-list" id="menuList">
+          <li class="dish" data-category="grill">
+            <h3>Seekh kabab</h3><span class="price">Rs 890</span>
+            <p>Four hand-minced beef skewers with green chilli and coriander seed, served with mint raita.</p>
+            <span class="spice">Medium heat</span>
+          </li>
+          <li class="dish" data-category="grill">
+            <h3>Chicken malai boti</h3><span class="price">Rs 950</span>
+            <p>Thigh pieces marinated overnight in cream, white pepper and cardamom, then charred at the edges.</p>
+            <span class="spice">Mild</span>
+          </li>
+          <li class="dish" data-category="grill">
+            <h3>Rooftop fish tikka</h3><span class="price">Rs 1,450</span>
+            <p>Firm white fish rubbed with ajwain and red chilli, grilled on the bone side first.</p>
+            <span class="spice">Hot</span>
+          </li>
+          <li class="dish" data-category="karahi">
+            <h3>Chicken karahi</h3><span class="price">Rs 1,850</span>
+            <p>Tomato, ginger and black pepper, cooked in the pan it arrives in. Enough for two.</p>
+            <span class="spice">Medium heat</span>
+          </li>
+          <li class="dish" data-category="karahi">
+            <h3>Mutton karahi</h3><span class="price">Rs 2,900</span>
+            <p>Slow-cooked until it leaves the bone, finished with green chillies. Please allow 40 minutes.</p>
+            <span class="spice">Hot</span>
+          </li>
+          <li class="dish" data-category="karahi veg">
+            <h3>Paneer karahi</h3><span class="price">Rs 1,400</span>
+            <p>Fresh paneer and capsicum in the same tomato and ginger base, with no meat stock.</p>
+            <span class="spice">Medium heat</span>
+          </li>
+          <li class="dish" data-category="veg">
+            <h3>Daal makhani</h3><span class="price">Rs 780</span>
+            <p>Black lentils left on low coals through the afternoon, stirred with butter before serving.</p>
+            <span class="spice">Mild</span>
+          </li>
+          <li class="dish" data-category="veg">
+            <h3>Smoked baingan bharta</h3><span class="price">Rs 720</span>
+            <p>Aubergine blackened on the grill, mashed with onion, tomato and fresh coriander.</p>
+            <span class="spice">Medium heat</span>
+          </li>
+          <li class="dish" data-category="sweet veg">
+            <h3>Doodh patti</h3><span class="price">Rs 180</span>
+            <p>Tea leaves boiled straight in milk. Ask for it with cardamom, or extra strong.</p>
+          </li>
+          <li class="dish" data-category="sweet veg">
+            <h3>Kheer in clay</h3><span class="price">Rs 420</span>
+            <p>Rice pudding set in a small clay bowl and chilled, topped with pistachio.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Content section 2: story -->
+    <section class="section story" id="story">
+      <div class="container story-inner">
+        <h2>Named after the one that got away</h2>
+        <div>
+          <p>Lal patang means red kite. Before there was a kitchen up here, there was a family roof, a spool of string, and a red paper kite that snapped loose one evening and was never seen again.</p>
+          <p>The roof stayed the place where everyone gathered, so we put a grill on it. There are fourteen tables now, and the cooking is still what we would make at home: a short menu, meat bought the same morning, and bread that comes out when you sit down.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Content section 3: hours and location -->
+    <section class="section" id="visit">
+      <div class="container visit-inner">
+        <div>
+          <h2>When to come up</h2>
+          <p id="openStatus" class="open-status" aria-live="polite">Open Tuesday to Sunday, 5 pm to midnight.</p>
+          <table>
+            <caption>Opening hours</caption>
+            <tbody>
+              <tr><th scope="row">Monday</th><td>Closed</td></tr>
+              <tr><th scope="row">Tuesday to Sunday</th><td>5 pm to midnight</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <address>
+          <h3>Find us</h3>
+          <p>Fourth floor, 14 Example Street<br>Karachi, Pakistan</p>
+          <p>Phone: 0300 0000000<br>Email: <a href="mailto:hello@lalpatang.example">hello@lalpatang.example</a></p>
+          <p>There is a lift to the third floor, then one flight of stairs. Call ahead if you need help with the last part.</p>
+        </address>
+      </div>
+    </section>
+
+    <!-- Contact form with validation -->
+    <section class="section contact" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <h2>Book a table</h2>
+          <p>Tell us when you are coming and how many of you there are. For groups over 12, please phone instead.</p>
+        </div>
+        <form id="bookingForm" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" autocomplete="name" aria-describedby="nameError">
+            <p class="error" id="nameError"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError">
+            <p class="error" id="emailError"></p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date" aria-describedby="dateError">
+              <p class="error" id="dateError"></p>
+            </div>
+            <div class="field">
+              <label for="guests">Guests</label>
+              <input type="number" id="guests" name="guests" min="1" max="12" value="2" aria-describedby="guestsError">
+              <p class="error" id="guestsError"></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Anything we should know? (optional)</label>
+            <textarea id="message" name="message" rows="3"></textarea>
+          </div>
+          <button class="button submit" type="submit">Request booking</button>
+          <p id="formSuccess" class="success" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Lal Patang. A fictional restaurant made for a web development lab.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>

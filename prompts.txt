@@ -1,0 +1,101 @@
+AI PROMPTS DOCUMENTATION
+Project:  Lal Patang, Restaurant Menu & Information Portal
+AI tool:  Claude (Anthropic)
+
+The site was generated with Claude from the lab brief. The prompts below break
+that work into one targeted prompt per content area. Each entry gives the
+prompt, the technique it uses, and the content that appears on the site.
+
+
+------------------------------------------------------------
+1. BRAND IDENTITY
+------------------------------------------------------------
+Technique: role + constraints + output format
+
+Prompt:
+"Act as a brand designer. Create an identity for a fictional rooftop
+restaurant in Karachi that serves charcoal grills and karahi. Give me: a name
+in Roman Urdu with its meaning, one headline under 6 words, a colour palette of
+4 hex codes, and a font pairing. Base everything on one local image. Avoid
+generic words such as 'authentic', 'delicious' and 'experience'."
+
+Used on site:
+- Name: Lal Patang (red kite)
+- Headline: "Dinner, four floors up."
+- Colours: #C9242C red, #17407A blue, #F2B01E yellow, #14263F ink
+- Fonts: Yatra One (headings), Mukta (body)
+
+
+------------------------------------------------------------
+2. SECTION HEADINGS AND BODY CONTENT
+------------------------------------------------------------
+Technique: context + tone + length limits
+
+Prompt:
+"Write website copy for Lal Patang, a 14-table family-run rooftop restaurant.
+Sections: hero, menu, our story, opening hours, booking. For each, write one
+short conversational heading. For the hero, add two sentences. For the story,
+add two paragraphs of under 60 words each explaining the kite name. Use plain
+English, specific details and no exclamation marks."
+
+Used on site:
+- Headings: "What's cooking", "Named after the one that got away",
+  "When to come up", "Book a table"
+- Hero text and both story paragraphs
+
+
+------------------------------------------------------------
+3. PRODUCT DESCRIPTIONS (MENU)
+------------------------------------------------------------
+Technique: few-shot (one example sets the style)
+
+Prompt:
+"Write 10 menu items: 3 grill, 3 karahi (one vegetarian), 2 other vegetarian
+dishes, 2 chai or sweets. For each give a name, a price in Pakistani rupees, a
+description of under 20 words that mentions an ingredient or cooking method,
+and a heat level for savoury dishes. Match this example:
+Seekh kabab | Rs 890 | Four hand-minced beef skewers with green chilli and
+coriander seed, served with mint raita. | Medium heat"
+
+Used on site:
+- All 10 dishes in the "What's cooking" section
+
+
+------------------------------------------------------------
+4. CONTACT INFORMATION AND DETAILS
+------------------------------------------------------------
+Technique: negative constraints (no real data)
+
+Prompt:
+"Create contact details for a fictional Karachi restaurant: address, phone,
+email and weekly opening hours, closed one day a week. Make them obviously
+placeholders so they cannot belong to a real person or business, and use the
+.example domain for the email. Add one practical note about getting to a
+fourth-floor rooftop."
+
+Used on site:
+- Address, phone, email, hours table and the note about the lift
+
+
+------------------------------------------------------------
+5. FORM MESSAGES
+------------------------------------------------------------
+Technique: task breakdown + rules for each field
+
+Prompt:
+"Write validation messages for a booking form with name, email, date and
+guests (1 to 12). The restaurant is closed on Mondays. Each message should be
+one sentence that tells the visitor how to fix the problem. Also write a
+success message that makes clear this is a demo and nothing was sent."
+
+Used on site:
+- Error and success messages in script.js
+
+
+------------------------------------------------------------
+WHAT MADE THE PROMPTS WORK
+------------------------------------------------------------
+- Word limits kept the copy short enough for a web page.
+- Listing words to avoid removed generic marketing language.
+- One example dish kept all ten descriptions in the same style.
+- Asking for placeholder details avoided publishing someone's real contact data.
